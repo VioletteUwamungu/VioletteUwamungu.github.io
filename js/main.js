@@ -5,8 +5,8 @@
      anything left empty stays hidden, so the page never shows a dead link.
      ------------------------------------------------------------------ */
   const LINKS = {
-    linkedin: "",      // e.g. "https://www.linkedin.com/in/your-handle/"
-    github: "",        // e.g. "https://github.com/your-handle"
+    linkedin: "https://www.linkedin.com/in/violette-uwamungu-74b4bb184/",
+    github: "https://github.com/VioletteUwamungu",
     publication: "",   // the published teeth-cleaning prevalence article
     certificates: ""   // the "View certificates" link from the CV
   };
